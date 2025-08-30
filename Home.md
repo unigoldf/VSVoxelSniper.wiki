@@ -60,3 +60,9 @@ smooth - /b e smooth
 
 ### just for fun:
 /b lightning (shoots a bolt of lightning at your target block)
+
+
+## Permissions
+vsvoxelsniperuser Grants user ability to use voxelsniper
+
+/player PLAYERNAME privilege grant vsvoxelsniperuser
