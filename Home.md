@@ -1,34 +1,68 @@
-Currently Utilizes custom items. VSArrow, and VSGunpowder
+## Tool Items
+
+The tools you need are the Ornate Gold Arrow, and Blasting Powder.
+
+<img width="157" height="87" alt="image" src="https://github.com/user-attachments/assets/484d6bcd-294d-4d8c-9945-7469ea54eaed" />
+
 
 ## **Set your brush size:**
 
 set brush size
-/b #   ex: /b 6
+
+/b #   
+
+example: /b 6
+
+
 
 Set an alternate (modified) brush size which is activated by holding the left shift key.
-/b #,#   ex:/b 15,5   (in this example your normal brush size will be 15, if you hold left shift it will be modified to 5)
+
+/b #,#   
+
+example: /b 15,5   (in this example your normal brush size will be 15, if you hold left shift it will be modified to 5)
+
+
 
 Specify a range. Your brush size will be a random number between the two specified.
-/b #-#   ex: /b 1-10   (in this example every time your click the brush size will be a random size between 1 and 10)
+
+/b #-#   
+
+example: /b 1-10   (in this example every time your click the brush size will be a random size between 1 and 10)
+
+
 
 Use a range and modified size.
-/b #-#,#-#   ex: /b 10-20,3-7   (Normal range is 10 to 20, and the modified range is 3 to 7)
+
+/b #-#,#-#   
+example: /b 10-20,3-7   (Normal range is 10 to 20, and the modified range is 3 to 7)
+
 
 
 ## **Brush Material Performers**
+
 m - Material, places material(s) in the shape specified.
+
 mm - Material Replace, replaces a specified material(s) with another specified material(s).
-ex: /b b mm   (ball brush that will only replace material)
+
+ex: /b b mm   (ball brush that will only replace specified material types)
+
 ex:/b v m   (voxel brush that will replace everything)
+
 
 
 ## **Material Selection**
 
 Place Material:
-/v sets your material list to whichever block you're looking at.
-/v <BlockID> sets your material list to the specified block id.
-/v add <BlockID> adds the specified material to your material list. (you can also just look at the desired block)
-/v remove <BlockID> removes the specified material from your material list. (you can also just look at the desired block)
+
+/v - sets your material list to whichever block you're looking at.
+
+/v BlockID - sets your material list to the specified block id.
+
+https://wiki.vintagestory.at/Block_codes
+
+/v add BlockID - adds the specified material to your material list. (you can also just look at the desired block)
+
+/v remove BlockID - removes the specified material from your material list. (you can also just look at the desired block)
 
 /vr handles the material replace list, and has the same handling features.
 
@@ -37,32 +71,56 @@ Place Material:
 ## **Implemented Brushes:**
 
 ### # Material Placement Shapes:
+
+
 Snipe(Single Block) - b s
+
 Ball - /b b
+
 Disk - /b d
+
 Voxel - /b v
+
 VoxelDisk - /b vd
+
 DiskFace - /b df
+
 VoxelDiskFace - /b vdf
+
 Line - /b line (set starting point with gunpowerder, set target point with the arrow)
+
 Ray - /b ray (creates a line from your head position to the target block)
 
+
+
 ### Erode Brushes:
-melt - /b e melt
-lift - /b e lift
-fill - /b e fill
-smooth - /b e smooth
+/b e melt - to melt the terrain
+
+/b e lift - to lift the terrain
+
+/b e fill - to fill the terrain
+
+/b e smooth - to smooth the terrain
+
 
 ### utility brushes:
 /b drain (removes liquids on the liquid layer)
+
+
 /b tp (teleports you to the target block)
 
 
+
 ### just for fun:
+
+
 /b lightning (shoots a bolt of lightning at your target block)
 
 
 ## Permissions
+
+
 vsvoxelsniperuser Grants user ability to use voxelsniper
+
 
 /player PLAYERNAME privilege grant vsvoxelsniperuser
