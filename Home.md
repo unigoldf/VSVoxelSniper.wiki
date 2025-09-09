@@ -94,6 +94,26 @@ Line - /b line (set starting point with gunpowerder, set target point with the a
 
 Ray - /b ray (creates a line from your head position to the target block)
 
+Set - /b set (sets a defined volume to the specified material) you can use the shift key to use for feet position
+
+Dill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
+
+Fill Fluid - /b ff (works similarly to fill down, but only effects the fluid layer)
+
+
+
+### Overlay - /b over d# OverlayPerformer
+
+d is for debth (/b over d3) will replace 3 blocks deep
+
+Overlay Performers: 
+
+All (replaces all blocks), 
+
+Some (uses filters to avoid replacing blocks you probably don't want changed), 
+
+Replace (manually specify the blocks to replace with the "/vr" list)
+
 
 
 ### Erode Brushes:
