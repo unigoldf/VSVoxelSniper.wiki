@@ -114,6 +114,9 @@ Some (uses filters to avoid replacing blocks you probably don't want changed),
 
 Replace (manually specify the blocks to replace with the "/vr" list)
 
+<img width="1539" height="807" alt="image" src="https://github.com/user-attachments/assets/2d796744-cb8c-4317-a1b3-4a6204d30148" />
+
+
 
 
 ### Erode Brushes:
