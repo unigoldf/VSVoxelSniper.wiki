@@ -5,7 +5,7 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 <img width="157" height="87" alt="image" src="https://github.com/user-attachments/assets/484d6bcd-294d-4d8c-9945-7469ea54eaed" />
 
 
-## **Set your brush size:**
+## **Undo:**
 /u to undo one
 
 /u 5 to undo 5 times
