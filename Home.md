@@ -97,7 +97,7 @@ VoxelDiskFace - /b vdf
 <img width="1059" height="732" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
 
 
-Line - /b line (set starting point with gunpowerder, set target point with the arrow)
+Line - /b line (set starting point with gunpowerder, set target point with the arrow) (hold left shift to use your players position)
 
 Ray - /b ray (creates a line from your head position to the target block)
 
