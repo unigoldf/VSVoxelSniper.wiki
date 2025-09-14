@@ -103,7 +103,7 @@ Ray - /b ray (creates a line from your head position to the target block)
 
 Set - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
 
-Dill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
+Fill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
 
 Fill Fluid - /b ff (works similarly to fill down, but only effects the fluid layer)
 
