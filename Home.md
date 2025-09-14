@@ -101,7 +101,7 @@ Line - /b line (set starting point with gunpowerder, set target point with the a
 
 Ray - /b ray (creates a line from your head position to the target block)
 
-Set - /b set (sets a defined volume to the specified material) you can use the shift key to use for feet position
+Set - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
 
 Dill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
 
