@@ -6,9 +6,9 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 
 
 ## **Undo:**
-/u to undo one
+* /u - to undo once
 
-/u 5 to undo 5 times
+* /u 5 -  to undo 5 times
 
 
 ## **Set your brush size:**
@@ -16,7 +16,7 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 
 set brush size
 
-/b #   
+* /b #   
 
 example: /b 6
 
@@ -24,7 +24,7 @@ example: /b 6
 
 Set an alternate (modified) brush size which is activated by holding the left shift key.
 
-/b #,#   
+* /b #,#   
 
 example: /b 15,5   (in this example your normal brush size will be 15, if you hold left shift it will be modified to 5)
 
@@ -32,7 +32,7 @@ example: /b 15,5   (in this example your normal brush size will be 15, if you ho
 
 Specify a range. Your brush size will be a random number between the two specified.
 
-/b #-#   
+* /b #-#   
 
 example: /b 1-10   (in this example every time your click the brush size will be a random size between 1 and 10)
 
@@ -40,20 +40,20 @@ example: /b 1-10   (in this example every time your click the brush size will be
 
 Use a range and modified size.
 
-/b #-#,#-#   
+* /b #-#,#-#   
 example: /b 10-20,3-7   (Normal range is 10 to 20, and the modified range is 3 to 7)
 
 
 
 ## **Brush Material Performers**
 
-m - Material, places material(s) in the shape specified.
+* m - Material, places material(s) in the shape specified.
 
-mm - Material Replace, replaces a specified material(s) with another specified material(s).
+* mm - Material Replace, replaces a specified material(s) with another specified material(s).
 
-ex: /b b mm   (ball brush that will only replace specified material types)
+* ex: /b b mm   (ball brush that will only replace specified material types)
 
-ex:/b v m   (voxel brush that will replace everything)
+* ex:/b v m   (voxel brush that will replace everything)
 
 
 
@@ -61,17 +61,17 @@ ex:/b v m   (voxel brush that will replace everything)
 
 Place Material:
 
-/v - sets your material list to whichever block you're looking at.
+* /v - sets your material list to whichever block you're looking at.
 
-/v BlockID - sets your material list to the specified block id.
+* /v BlockID - sets your material list to the specified block id.
 
 https://wiki.vintagestory.at/Block_codes
 
-/v add BlockID - adds the specified material to your material list. (you can also just look at the desired block)
+* /v add BlockID - adds the specified material to your material list. (you can also just look at the desired block)
 
-/v remove BlockID - removes the specified material from your material list. (you can also just look at the desired block)
+* /v remove BlockID - removes the specified material from your material list. (you can also just look at the desired block)
 
-/vr handles the material replace list, and has the same handling features.
+* /vr handles the material replace list, and has the same handling features.
 
 
 
@@ -82,34 +82,36 @@ https://wiki.vintagestory.at/Block_codes
 
 Snipe(Single Block) - b s
 
-Ball - /b b
+* Ball - /b b
 
-Disk - /b d
+* Disk - /b d
 
-Voxel - /b v
+* Voxel - /b v
 
-VoxelDisk - /b vd
+* VoxelDisk - /b vd
 
-DiskFace - /b df
+* DiskFace - /b df
 
-VoxelDiskFace - /b vdf
+* VoxelDiskFace - /b vdf
 
 <img width="529" height="366" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
 
 
-Line - /b line (set starting point with gunpowerder, set target point with the arrow) (hold left shift to use your players position)
+* Line - /b line (set starting point with gunpowerder, set target point with the arrow) (hold left shift to use your players position)
 
-Ray - /b ray (creates a line from your head position to the target block)
+* Ray - /b ray (creates a line from your head position to the target block)
 
-Set - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
+* Set - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
 
-Fill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
+* Fill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
 
-Fill Fluid - /b ff (works similarly to fill down, but only effects the fluid layer)
+* Fill Fluid - /b ff (works similarly to fill down, but only effects the fluid layer)
 
 
 
-### Overlay - /b over d# OverlayPerformer
+### Overlay
+
+* /b over d# OverlayPerformer
 
 d is for debth (/b over d3) will replace 3 blocks deep
 
@@ -126,24 +128,25 @@ Replace (manually specify the blocks to replace with the "/vr" list)
 
 
 
-### Erode Brushes:
-/b e melt - to melt the terrain
+### Erosion Brushes:
 
-/b e lift - to lift the terrain
+* /b e melt - to melt the terrain
 
-/b e fill - to fill the terrain
+* /b e lift - to lift the terrain
 
-/b e smooth - to smooth the terrain
+* /b e fill - to fill the terrain
+
+* /b e smooth - to smooth the terrain
 
 
 ### Blend Brushes:
-/b bb - blend ball
+* /b bb - blend ball
 
-/b bv - blend voxel
+* /b bv - blend voxel
 
-/b bd - blend disk
+* /b bd - blend disk
 
-/b bvd - blend voxel disk
+* /b bvd - blend voxel disk
 
 ### Splatter Brushes:
 
@@ -166,57 +169,67 @@ and the (r) to control the number of times this process will repeat
 10000 = 100%
 
 
-/b sb s% g% r# - splatter ball
+* /b sb s% g% r# - splatter ball
 
-/b sv s% g% r# - splatter voxel
+* /b sv s% g% r# - splatter voxel
 
-/b sd s% g% r# - splatter disk
+* /b sd s% g% r# - splatter disk
 
-/b svd s% g% r# - splatter voxel disk
+* /b svd s% g% r# - splatter voxel disk
 
-/b sdf s% g% r#  - splatter disk face
+* /b sdf s% g% r#  - splatter disk face
 
-/b svdf s% g% r# - splatter voxel disk face
+* /b svdf s% g% r# - splatter voxel disk face
 
-/b sover s% g% r# - splatter oerlay
+* /b sover s% g% r# - splatter oerlay
 
 
 
 
 examples:
 
-/b svd s2000 g0 r0
+* /b svd s2000 g0 r0
 
 <img width="658" height="448" alt="2025-09-18_20-30-30" src="https://github.com/user-attachments/assets/e3cb45e9-3d1a-4daf-a1bf-2b1c439e28c5" />
 
 
-/b svd s100 g7000 r10
+* /b svd s100 g7000 r10
 
 <img width="658" height="448" alt="2025-09-18_20-31-11" src="https://github.com/user-attachments/assets/30dc9772-541b-485e-9df9-42bbaf166273" />
 
 
-For a better explanation here is video!
+For a better explanation here is a video!
 https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 
 ### utility brushes:
-/b drain (removes liquids on the liquid layer)
+* /b drain - removes liquids on the liquid layer
 
 
-/b tp (teleports you to the target block)
+* /b tp - teleports you to the target block
 
 
 
 ### just for fun:
 
 
-/b lightning (shoots a bolt of lightning at your target block)
+* /b lightning - shoots a bolt of lightning at your target block
+
+
+### Client Settings:
+
+* /vs range # - to set your sniping range
+
+* /vs liquidselectable true|false - to set if your brush will return liquid block ("ls" for shorthand)
+
+* /vs strokefrequency # - to see the cooldown in seconds between brush strokes (between .05 and 1. default is .1, "sf" for shorthand)
+
+* /vs highlight true|false - to set if you want your target block highlighted ("hl" for shorthand)
 
 
 ## Permissions
 
-
 vsvoxelsniperuser Grants user ability to use voxelsniper
 
 
-/player PLAYERNAME privilege grant vsvoxelsniperuser
+* /player PLAYERNAME privilege grant vsvoxelsniperuser
