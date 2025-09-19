@@ -202,6 +202,13 @@ For a better explanation here is a video!
 https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 
+### Cylinder:
+
+* /b c
+
+to set the height, use /vh #
+
+
 ### utility brushes:
 * /b drain - removes liquids on the liquid layer
 
