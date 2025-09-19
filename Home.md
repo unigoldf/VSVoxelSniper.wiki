@@ -94,7 +94,7 @@ DiskFace - /b df
 
 VoxelDiskFace - /b vdf
 
-<img width="1059" height="732" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
+<img width="529" height="366" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
 
 
 Line - /b line (set starting point with gunpowerder, set target point with the arrow) (hold left shift to use your players position)
@@ -121,7 +121,7 @@ Some (uses filters to avoid replacing blocks you probably don't want changed),
 
 Replace (manually specify the blocks to replace with the "/vr" list)
 
-<img width="1539" height="807" alt="image" src="https://github.com/user-attachments/assets/2d796744-cb8c-4317-a1b3-4a6204d30148" />
+<img width="769" height="403" alt="image" src="https://github.com/user-attachments/assets/2d796744-cb8c-4317-a1b3-4a6204d30148" />
 
 
 
@@ -134,6 +134,69 @@ Replace (manually specify the blocks to replace with the "/vr" list)
 /b e fill - to fill the terrain
 
 /b e smooth - to smooth the terrain
+
+
+### Blend Brushes:
+/b bb - blend ball
+
+/b bv - blend voxel
+
+/b bd - blend disk
+
+/b bvd - blend voxel disk
+
+### Splatter Brushes:
+
+Splatter Brushes allow you to places blocks randomly in an area with some parameters to form a splatter effect.
+
+Use the (s) seed parameter to control the percentage of seed blocks in the area
+
+the (g) parameter to control the likelihood of a growth forming from a seed
+
+and the (r) to control the number of times this process will repeat
+
+(percentages in these parameters are expressed with some extra digits)
+
+1 = .01%
+
+50 = .5%
+
+2000 = 20%
+
+10000 = 100%
+
+
+/b sb s% g% r# - splatter ball
+
+/b sv s% g% r# - splatter voxel
+
+/b sd s% g% r# - splatter disk
+
+/b svd s% g% r# - splatter voxel disk
+
+/b sdf s% g% r#  - splatter disk face
+
+/b svdf s% g% r# - splatter voxel disk face
+
+/b sover s% g% r# - splatter oerlay
+
+
+
+
+examples:
+
+/b svd s2000 g0 r0
+
+<img width="658" height="448" alt="2025-09-18_20-30-30" src="https://github.com/user-attachments/assets/e3cb45e9-3d1a-4daf-a1bf-2b1c439e28c5" />
+
+
+/b svd s100 g7000 r10
+
+<img width="658" height="448" alt="2025-09-18_20-31-11" src="https://github.com/user-attachments/assets/30dc9772-541b-485e-9df9-42bbaf166273" />
+
+
+For a better explanation here is video!
+https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 
 ### utility brushes:
