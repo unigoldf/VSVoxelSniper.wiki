@@ -229,7 +229,7 @@ to set the height, use /vh #
 
 * /vs liquidselectable true|false - to set if your brush will return liquid block ("ls" for shorthand)
 
-* /vs strokefrequency # - to see the cooldown in seconds between brush strokes (between .05 and 1. default is .1, "sf" for shorthand)
+* /vs strokefrequency # - to set the cooldown in seconds between brush strokes (between .05 and 1. default is .1, "sf" for shorthand)
 
 * /vs highlight true|false - to set if you want your target block highlighted ("hl" for shorthand)
 
