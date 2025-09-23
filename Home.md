@@ -181,7 +181,7 @@ and the (r) to control the number of times this process will repeat
 
 * /b svdf s% g% r# - splatter voxel disk face
 
-* /b sover s% g% r# - splatter overlay
+* /b sover d# OverlayPerformer s% g% r# - splatter overlay
 
 
 
