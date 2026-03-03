@@ -274,11 +274,11 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 > * Example - **/b tree acacia s:.6-1.3**
 
-* **Forest** - /b forest _TreeType_ s:#-# d# - Creates a forest in a cylinder shape from your clicked block.
+* **Forest** - /b forest _TreeType_ s:#-# d# - Creates a forest in a cylindrical shape from your clicked block.
 
 > * You have the same options as the tree brush, with the addition of the density parameter. Specify a number between .01 - 1. 
 
-> * Example - **/b forest fir s:.6-1.2 d:.8**
+> * Example - **/b forest fir,larch s:.6-1.2 d:.8**
 
 
 ### utility brushes:
