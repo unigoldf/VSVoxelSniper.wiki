@@ -212,9 +212,59 @@ For a better explanation here is a video!
 https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 
+### Clone Stamp
+
+* /b cs _Mode_ r:_rRotationMode_ q:_QueueMode_ f:_(boolean)ForestMode_ d:_ForestModeDensity_
+
+> Clone stamp is a tool to quickly copy and paste decorations around an environment. A great use case is custom trees and boulders.
+
+> Specify the radius of the copied area with your brush size, and the height with /vh #.
+
+> Copy an area by clicking the base with the gunpower. 
+
+> * tip: build your thing on top of a dirt block, then copy from that block.
+
+> You can alter the vertical copy position with the /vc # command. 
+
+**Clone Stamp Mode** - Example: /b cs a
+
+> * _a_ - pastes without air
+
+> * _f_ - pastes with out altering any non air blocks in the paste zone
+
+> * _d_ - pastes including air in copied region
+
+**Rotation** - Example: /b cs r:c
+
+> * _n_ - no rotation
+
+> * _r_ - random rotation
+
+> * _c_ - cycled rotation, every placement rotates by 90 degrees
+
+**Queue** - Example: /b cs q:r
+
+> You can create a queue of up to 10 selections by right clicking with your gunpowder. Left Shift + Right Click to clear your queue.
+
+> * _s_ - single, no queue
+
+> * _r_ - random, each placement is randomly selected from your queue
+
+> * _c_ - cycle, each placement is selected sequentially from your queue
+
+**Forest Mode** - Example: /b cs f:true
+
+> Will use the same algorithm as the forest brush to execute your placement over an area, rather than just the single block your click.
+
+**Forest Density** - Example: /b cs d:.8
+
+> Specify the density of placement if forest mode is enabled. Between .01 and 1.
+
+
+
 ### Trees:
 
-* /b tree _TreeType_ s:#-# - Creates a single tree on clicked block.
+* **Single Tree** - /b tree _TreeType_ s:#-# - Creates a single tree on clicked block.
 
 > You can specify multiple tree types by separating them with commas. 
 
@@ -224,9 +274,9 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 > * Example - **/b tree acacia s:.6-1,3**
 
-* /b forest _TreeType_ s:#-# d# - Creates a forest in a cylinder shape from your clicked block.
+* **Forest** - /b forest _TreeType_ s:#-# d# - Creates a forest in a cylinder shape from your clicked block.
 
-> * You have the same options as the tree brush, with the addition of the density parameter. Specify a number between 0 - 1. 
+> * You have the same options as the tree brush, with the addition of the density parameter. Specify a number between .01 - 1. 
 
 > * Example - **/b forest fir s:.6-1.2 d:.8**
 
