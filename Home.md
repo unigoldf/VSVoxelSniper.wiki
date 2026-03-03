@@ -103,17 +103,19 @@ https://wiki.vintagestory.at/Block_codes
 <img width="529" height="366" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
 
 
-* **Line** - /b line (set starting point with gunpowder, set target point with the arrow) (hold left shift to use your players position)
+* **Line** - /b line - set starting point with gunpowder, set target point with the arrow) (hold left shift to use your players position
 
-* **Ray** - /b ray (creates a line from your head position to the target block)
+* **Ray** - /b ray - creates a line from your head position to the target block
 
-* **Set** - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
+* **Set** - /b set - sets a defined volume to the specified material) (hold left shift to use your players position
 
 * **Spike** - /b spike - INTENSIVE! Creates a spike. Use /vh # or /vh #-# to specify the length or use a range of lengths. Your brush size will determine the base size. The brush size is hard limited to a maximum of 25 for this brush.
 
-* **Fill Down** - /b fd (replaces air with your selected material downwards until blocks are encountered)
+* **Cylinder** - /b c - Creates a cylinder upward from the point clicked. Use /vh to specify the height.
 
-* **Fill Fluid** - /b ff (works similarly to fill down, but only effects the fluid layer)
+* **Fill Down** - /b fd - replaces air with your selected material downwards until blocks are encountered
+
+* **Fill Fluid** - /b ff - works similarly to fill down, but only effects the fluid layer
 
 
 
@@ -125,11 +127,11 @@ d is for debth (/b over d3) will replace 3 blocks deep
 
 Overlay Performers: 
 
-All (replaces all blocks), 
+* All (replaces all blocks), 
 
-Some (uses filters to avoid replacing blocks you probably don't want changed), 
+* Some (uses filters to avoid replacing blocks you probably don't want changed), 
 
-Replace (manually specify the blocks to replace with the "/vr" list)
+* Replace (manually specify the blocks to replace with the "/vr" list)
 
 <img width="769" height="403" alt="image" src="https://github.com/user-attachments/assets/2d796744-cb8c-4317-a1b3-4a6204d30148" />
 
@@ -160,11 +162,11 @@ Replace (manually specify the blocks to replace with the "/vr" list)
 
 Splatter Brushes allow you to places blocks randomly in an area with some parameters to form a splatter effect.
 
-Use the (s) seed parameter to control the percentage of seed blocks in the area
+> Use the (s) seed parameter to control the percentage of seed blocks in the area
 
-the (g) parameter to control the likelihood of a growth forming from a seed
+> The (g) parameter to control the likelihood of a growth forming from a seed
 
-and the (r) to control the number of times this process will repeat
+> The (r) to control the number of times this process will repeat
 
 (percentages in these parameters are expressed with some extra digits)
 
@@ -210,11 +212,23 @@ For a better explanation here is a video!
 https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 
-### Cylinder:
+### Trees:
 
-* /b c
+* /b tree _TreeType_ s:#-# - Creates a single tree on clicked block.
 
-to set the height, use /vh #
+> You can specify multiple tree types by separating them with commas. 
+
+> * Example - **/b tree fir,redwoodpine,oldenglishoak**
+
+> You can specify a size or size range with the s: parameter. 
+
+> * Example - **/b tree acacia s:.6-1,3**
+
+* /b forest _TreeType_ s:#-# d# - Creates a forest in a cylinder shape from your clicked block.
+
+> * You have the same options as the tree brush, with the addition of the density parameter. Specify a number between 0 - 1. 
+
+> * Example - **/b forest fir s:.6-1.2 d:.8**
 
 
 ### utility brushes:
