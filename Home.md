@@ -11,7 +11,7 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 * /u 5 -  to undo 5 times
 
 
-## **Set your brush size:**
+## **Set Your Brush Size:**
 
 
 set brush size
@@ -51,9 +51,15 @@ example: /b 10-20,3-7   (Normal range is 10 to 20, and the modified range is 3 t
 
 * mm - Material Replace, replaces a specified material(s) with another specified material(s).
 
-* ex: /b b mm   (ball brush that will only replace specified material types)
+* o - Override, Replace all non air blocks with specified material(s).
 
-* ex:/b v m   (voxel brush that will replace everything)
+* os - Override Solid, Replace all blocks that contain a non air blocktype on the Solid layer with specified material(s).
+
+* ol - Override Liquid, Replace all blocks that contain a non air blocktype on the Fluid layer with specified material(s).
+
+* example: /b b mm   (ball brush that will only replace specified material types)
+
+* example: /b v m   (voxel brush that will replace everything)
 
 
 
@@ -80,32 +86,34 @@ https://wiki.vintagestory.at/Block_codes
 ### # Material Placement Shapes:
 
 
-Snipe(Single Block) - b s
+* **Snipe** (single block) - /b s
 
-* Ball - /b b
+* **Ball** - /b b
 
-* Disk - /b d
+* **Disk** - /b d
 
-* Voxel - /b v
+* **Voxel** - /b v
 
-* VoxelDisk - /b vd
+* **VoxelDisk** - /b vd
 
-* DiskFace - /b df
+* **DiskFace** - /b df
 
-* VoxelDiskFace - /b vdf
+* **VoxelDiskFace** - /b vdf
 
 <img width="529" height="366" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
 
 
-* Line - /b line (set starting point with gunpowerder, set target point with the arrow) (hold left shift to use your players position)
+* **Line** - /b line (set starting point with gunpowder, set target point with the arrow) (hold left shift to use your players position)
 
-* Ray - /b ray (creates a line from your head position to the target block)
+* **Ray** - /b ray (creates a line from your head position to the target block)
 
-* Set - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
+* **Set** - /b set (sets a defined volume to the specified material) (hold left shift to use your players position)
 
-* Fill Down - /b fd (replaces air with your selected material downwards until blocks are encountered)
+* **Spike** - /b spike - INTENSIVE! Creates a spike. Use /vh # or /vh #-# to specify the length or use a range of lengths. Your brush size will determine the base size. The brush size is hard limited to a maximum of 25 for this brush.
 
-* Fill Fluid - /b ff (works similarly to fill down, but only effects the fluid layer)
+* **Fill Down** - /b fd (replaces air with your selected material downwards until blocks are encountered)
+
+* **Fill Fluid** - /b ff (works similarly to fill down, but only effects the fluid layer)
 
 
 
