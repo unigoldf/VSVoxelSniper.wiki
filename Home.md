@@ -272,7 +272,7 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 > You can specify a size or size range with the s: parameter. 
 
-> * Example - **/b tree acacia s:.6-1,3**
+> * Example - **/b tree acacia s:.6-1.3**
 
 * **Forest** - /b forest _TreeType_ s:#-# d# - Creates a forest in a cylinder shape from your clicked block.
 
