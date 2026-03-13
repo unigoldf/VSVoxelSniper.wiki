@@ -269,7 +269,7 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 > You can add your own maps in "/VintagestoryData/ModConfig/VSVoxelSniperConfig/HeightMaps/" for single player, or "data/ModConfig/VSVoxelSniperConfig/HeightMaps/" on a server. If the applicable directory doesn't exist, run the server with the mod installed, or hop into a single player world with the mod installed first. It should be generated on the first run.
 
-> The arrow performs height brush operations, the gunpowder will perform a ball repalce operation, that replaces all non air blocks with your selected material.
+> The arrow performs height brush operations, the gunpowder will perform a ball replace operation, that replaces all non air blocks with your selected material.
 
 **Mode** - Example: /b hb m:n
 
@@ -277,7 +277,7 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 > * _i_ - Invert, pushes into the ground. (try the crateri map)
 
-> * _f_ - Flatten, builds up but does not exceede the height of the target block of each stroke.
+> * _f_ - Flatten, builds up but does not exceed the height of the target block of each stroke.
 
 **Rotation** - Example: /b hb r:n
 
