@@ -261,6 +261,37 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 > Specify the density of placement if forest mode is enabled. Between .01 and 1.
 
 
+### Height Brush
+
+* /b hb MapName mode:_mode_ rotation:_rotationmode_
+
+> use "/b hb list" to list available height maps for use.
+
+>You can add your own maps in "/VintagestoryData/ModConfig/VSVoxelSniperConfig/HeightMaps/" for single player, or "data/ModConfig/VSVoxelSniperConfig/HeightMaps/" on a server. If the applicable directory doesn't exist, run the server with the mod installed, or hop into a single player world with the mod installed first.
+
+**Mode** - Example: /b hb m:n
+
+> * _n_ - Normal, Builds up from the ground.
+
+> * _i_ - invert, Pushes into the ground. (try the crateri map)
+
+> * _f_ - flatten, Builds up but does not exceede the height of the target block of each stroke.
+
+**Rotation** - Example: /b hb r:n
+
+> * _n_ - None, Does not rotate the map..
+
+> * _r_ - Random, rotates the map randomly each brush stroke.
+
+> * _c_ - Cycle, rotates the map 90 degrees each brush stroke.
+
+> * _90_ - Rotates the map by 90 Degrees from the starting rotation.
+
+> * _180_ - Rotates the map by 180 Degrees from the starting rotation.
+
+> * _270_ - Rotates the map by 270 Degrees from the starting rotation.
+
+
 
 ### Trees:
 
