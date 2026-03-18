@@ -323,7 +323,7 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 * /b ruler - measures distance between 2 points. use blasting powder to set your first position, and the arrow to set your second. You can hold shift to use your players position.
 
-*/b er - Entity Removal, a brush to remove entities such as drops, animals, mobs. Does not remove all entities. NOT UNDOABLE, so be careful.
+* /b er - Entity Removal, a brush to remove entities such as drops, animals, mobs. Does not remove all entities. NOT UNDOABLE, so be careful.
 
 
 ### just for fun:
