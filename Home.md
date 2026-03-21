@@ -293,7 +293,7 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 > * _270_ - Rotates the map by 270 Degrees from the starting rotation.
 
-![hb](https://github.com/user-attachments/assets/e1e46468-7f41-4bdd-b716-43aac5669f27)
+![hb2](https://github.com/user-attachments/assets/145ce3e1-73a8-4473-9cf3-0751effb1d4b)
 
 ### Trees:
 
