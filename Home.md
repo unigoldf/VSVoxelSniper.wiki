@@ -122,6 +122,8 @@ https://wiki.vintagestory.at/Block_codes
 
 * **Fill Fluid** - /b ff - works similarly to fill down, but only effects the fluid layer
 
+![ff2](https://github.com/user-attachments/assets/0193d65c-18d4-46c6-9896-e1c8f70e306a)
+
 
 
 ### Overlay
@@ -339,9 +341,10 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 ### utility brushes:
 * /b drain - removes liquids on the liquid layer
 
+![drain2](https://github.com/user-attachments/assets/a951a7da-5ad5-4356-a5c2-b82a7c7f0f98)
+
 
 * /b tp - teleports you to the target block
-
 
 * /b ruler - measures distance between 2 points. use blasting powder to set your first position, and the arrow to set your second. You can hold shift to use your players position.
 
