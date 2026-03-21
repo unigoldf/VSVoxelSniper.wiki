@@ -90,6 +90,9 @@ https://wiki.vintagestory.at/Block_codes
 
 * **Ball** - /b b
 
+![ball2](https://github.com/user-attachments/assets/e0d3a852-2c19-4a2d-8877-e7f94bf055ac)
+
+
 * **Disk** - /b d
 
 * **Voxel** - /b v
@@ -110,6 +113,8 @@ https://wiki.vintagestory.at/Block_codes
 * **Set** - /b set - sets a defined volume to the specified material) (hold left shift to use your players position
 
 * **Spike** - /b spike - INTENSIVE! Creates a spike. Use /vh # or /vh #-# to specify the length or use a range of lengths. Your brush size will determine the base size. The brush size is hard limited to a maximum of 25 for this brush.
+
+![spike2](https://github.com/user-attachments/assets/7a8f961d-a337-4df6-a2c1-c5d678a813c1)
 
 * **Cylinder** - /b c - Creates a cylinder upward from the point clicked. Use /vh to specify the height.
 
@@ -322,6 +327,9 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 > * You have the same options as the tree brush, with the addition of the density parameter. Specify a number between .01 - 1. 
 
 > * Example - **/b forest fir,larch s:.6-1.2 d:.8**
+
+![forest2](https://github.com/user-attachments/assets/7403d9dc-cb75-45d2-8d04-f8d4f13e6649)
+
 
 
 ### utility brushes:
