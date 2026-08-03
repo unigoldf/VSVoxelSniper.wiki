@@ -253,35 +253,33 @@ Specifies the density of placement when Forest Mode is enabled. Range: `.01` –
 
 ### Height Brush
 
-* /b hb MapName mode:_mode_ rotation:_rotationmode_
+/b hb MapName mode:mode rotation:rotationmode
 
-> use "/b hb list" to list available height maps for use.
+- Use `/b hb list` to see available height maps.
+- Add your own maps to:
+  - **Single player:** `/VintagestoryData/ModConfig/VSVoxelSniperConfig/HeightMaps/`
+  - **Server:** `data/ModConfig/VSVoxelSniperConfig/HeightMaps/`
+  - If the directory doesn't exist, run the game/server with the mod installed once and it will be created.
+- The **Arrow** performs height brush operations; the **Blasting Powder** performs a ball replace that replaces all non-air blocks with your selected material.
 
-> You can add your own maps in "/VintagestoryData/ModConfig/VSVoxelSniperConfig/HeightMaps/" for single player, or "data/ModConfig/VSVoxelSniperConfig/HeightMaps/" on a server. If the applicable directory doesn't exist, run the server with the mod installed, or hop into a single player world with the mod installed first. It should be generated on the first run.
+**Mode** — Example: `/b hb m:n`
 
-> The arrow performs height brush operations, the gunpowder will perform a ball replace operation, that replaces all non air blocks with your selected material.
+| Mode | Behavior |
+|------|----------|
+| `n` | **Normal** — builds up from the ground |
+| `i` | **Invert** — pushes into the ground *(try the `crateri` map)* |
+| `f` | **Flatten** — builds up but does not exceed the height of the target block |
 
-**Mode** - Example: /b hb m:n
+**Rotation** — Example: `/b hb r:n`
 
-> * _n_ - Normal, builds up from the ground.
-
-> * _i_ - Invert, pushes into the ground. (try the crateri map)
-
-> * _f_ - Flatten, builds up but does not exceed the height of the target block of each stroke.
-
-**Rotation** - Example: /b hb r:n
-
-> * _n_ - None, does not rotate the map..
-
-> * _r_ - Random, rotates the map randomly each brush stroke.
-
-> * _c_ - Cycle, rotates the map 90 degrees each brush stroke.
-
-> * _90_ - Rotates the map by 90 Degrees from the starting rotation.
-
-> * _180_ - Rotates the map by 180 Degrees from the starting rotation.
-
-> * _270_ - Rotates the map by 270 Degrees from the starting rotation.
+| Mode | Behavior |
+|------|----------|
+| `n` | None |
+| `r` | Random rotation per stroke |
+| `c` | Cycle — rotates 90° per stroke |
+| `90` | Rotates 90° from starting rotation |
+| `180` | Rotates 180° from starting rotation |
+| `270` | Rotates 270° from starting rotation |
 
 ![hb2](https://github.com/user-attachments/assets/b04e70a1-bbfc-471a-88d9-a97af3f17099)
 
@@ -289,23 +287,30 @@ Specifies the density of placement when Forest Mode is enabled. Range: `.01` –
 
 
 
-### Trees:
+---
 
-* **Single Tree** - /b tree _TreeType_ s:#-# - Creates a single tree on clicked block.
+### Trees
 
-> You can specify multiple tree types by separating them with commas. 
+**Single Tree**
 
-> * Example - **/b tree fir,redwoodpine,oldenglishoak**
+/b tree TreeType s:#-#
 
-> You can specify a size or size range with the s: parameter. 
+Creates a single tree on the clicked block.
 
-> * Example - **/b tree acacia s:.6-1.3**
+- Specify multiple tree types by separating them with commas:
+  > Example: `/b tree fir,redwoodpine,oldenglishoak`
+- Specify a size or size range with the `s:` parameter:
+  > Example: `/b tree acacia s:.6-1.3`
 
-* **Forest** - /b forest _TreeType_ s:#-# d# - Creates a forest in a cylindrical shape from your clicked block.
+**Forest**
 
-> * You have the same options as the tree brush, with the addition of the density parameter. Specify a number between .01 - 1. 
+/b forest TreeType s:#-# d#
 
-> * Example - **/b forest fir,larch s:.6-1.2 d:.8**
+Creates a forest in a cylindrical shape from your clicked block.
+
+- Same options as the tree brush, plus a **density** parameter (`.01`–`1`):
+  > Example: `/b forest fir,larch s:.6-1.2 d:.8`
+
 
 ![forest2](https://github.com/user-attachments/assets/7403d9dc-cb75-45d2-8d04-f8d4f13e6649)
 
