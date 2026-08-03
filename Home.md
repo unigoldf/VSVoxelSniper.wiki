@@ -109,19 +109,19 @@ Performers define how materials interact with existing blocks when brushing.
 
 
 
-### Overlay
+### Overlay Brush
 
-* /b over d# OverlayPerformer
+/b over d# OverlayPerformer
 
-d is for debth (/b over d3) will replace 3 blocks deep
+- **`d#`** — Depth *(e.g., `/b over d3` replaces 3 blocks deep)*
 
-Overlay Performers: 
+| OverlayPerformer | Description |
+|------------------|-------------|
+| **All** | Replaces all blocks |
+| **Some** | Uses filters to avoid replacing blocks you probably don't want changed |
+| **Replace** | Manually specify the blocks to replace with the `/vr` list |
 
-* All (replaces all blocks), 
 
-* Some (uses filters to avoid replacing blocks you probably don't want changed), 
-
-* Replace (manually specify the blocks to replace with the "/vr" list)
 
 ![overlay2](https://github.com/user-attachments/assets/976e389e-f61d-4bc4-bd9e-70bb82ca66c8)
 
@@ -150,60 +150,52 @@ Overlay Performers:
 
 
 ### Blend Brushes:
-* /b bb - blend ball
+| Command | Brush |
+|---------|-------|
+| `/b bb` | Blend Ball |
+| `/b bv` | Blend Voxel |
+| `/b bd` | Blend Disk |
+| `/b bvd` | Blend Voxel Disk |
 
-* /b bv - blend voxel
+### Splatter Brushes
 
-* /b bd - blend disk
+Splatter brushes place blocks randomly within an area using three parameters:
 
-* /b bvd - blend voxel disk
+| Parameter | Purpose |
+|-----------|---------|
+| `s%` | **Seed** — controls the percentage of seed blocks in the area |
+| `g%` | **Growth** — controls the likelihood of a growth forming from a seed |
+| `r#` | **Repeat** — controls the number of iterations |
 
-### Splatter Brushes:
+**Percentage reference:**
 
-Splatter Brushes allow you to places blocks randomly in an area with some parameters to form a splatter effect.
+| Value | Meaning |
+|-------|---------|
+| `1` | 0.01% |
+| `50` | 0.5% |
+| `2000` | 20% |
+| `10000` | 100% |
 
-> Use the (s) seed parameter to control the percentage of seed blocks in the area
+**Available splatter brushes:**
 
-> The (g) parameter to control the likelihood of a growth forming from a seed
+| Command | Brush |
+|---------|-------|
+| `/b sb s% g% r#` | Splatter Ball |
+| `/b sv s% g% r#` | Splatter Voxel |
+| `/b sd s% g% r#` | Splatter Disk |
+| `/b svd s% g% r#` | Splatter Voxel Disk |
+| `/b sdf s% g% r#` | Splatter Disk Face |
+| `/b svdf s% g% r#` | Splatter Voxel Disk Face |
+| `/b sover d# OverlayPerformer s% g% r#` | Splatter Overlay |
 
-> The (r) to control the number of times this process will repeat
+**Examples:**
+- `/b svd s2000 g0 r0`
 
-(percentages in these parameters are expressed with some extra digits)
-
-1 = .01%
-
-50 = .5%
-
-2000 = 20%
-
-10000 = 100%
-
-
-* /b sb s% g% r# - splatter ball
-
-* /b sv s% g% r# - splatter voxel
-
-* /b sd s% g% r# - splatter disk
-
-* /b svd s% g% r# - splatter voxel disk
-
-* /b sdf s% g% r#  - splatter disk face
-
-* /b svdf s% g% r# - splatter voxel disk face
-
-* /b sover d# OverlayPerformer s% g% r# - splatter overlay
-
-
-
-
-examples:
-
-* /b svd s2000 g0 r0
 
 <img width="658" height="448" alt="2025-09-18_20-30-30" src="https://github.com/user-attachments/assets/e3cb45e9-3d1a-4daf-a1bf-2b1c439e28c5" />
 
 
-* /b svd s100 g7000 r10
+- `/b svd s100 g7000 r10`
 
 <img width="658" height="448" alt="2025-09-18_20-31-11" src="https://github.com/user-attachments/assets/30dc9772-541b-485e-9df9-42bbaf166273" />
 
