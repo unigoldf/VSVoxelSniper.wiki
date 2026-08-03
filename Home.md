@@ -4,19 +4,18 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 
 <img width="157" height="87" alt="image" src="https://github.com/user-attachments/assets/484d6bcd-294d-4d8c-9945-7469ea54eaed" />
 
-
-
 ---
 
 ## Undo
 
+You're currently able to undo your last 30 brush strokes.
+
 | Command | Description |
 |---------|-------------|
-| `/u` | Undo once |
-| `/u 5` | Undo 5 times |
+| `/u` | To undo once |
+| `/u 5` | To undo 5 times |
 
 ---
-
 
 ## Brush Size
 
@@ -126,7 +125,7 @@ Performers define how materials interact with existing blocks when brushing.
 ![overlay2](https://github.com/user-attachments/assets/976e389e-f61d-4bc4-bd9e-70bb82ca66c8)
 
 
-
+---
 
 
 ### Erosion Brushes:
@@ -156,6 +155,8 @@ Performers define how materials interact with existing blocks when brushing.
 | `/b bv` | Blend Voxel |
 | `/b bd` | Blend Disk |
 | `/b bvd` | Blend Voxel Disk |
+
+---
 
 ### Splatter Brushes
 
@@ -203,6 +204,7 @@ Splatter brushes place blocks randomly within an area using three parameters:
 For a better explanation here is a video!
 https://www.youtube.com/watch?v=bTlaWFfl3R0
 
+---
 
 ### Clone Stamp
 
@@ -249,7 +251,7 @@ Uses the same algorithm as the Forest brush to spread placement over an area rat
 
 Specifies the density of placement when Forest Mode is enabled. Range: `.01` – `1`.
 
-
+---
 
 ### Height Brush
 
@@ -285,8 +287,6 @@ Specifies the density of placement when Forest Mode is enabled. Range: `.01` –
 
 ![hbf2](https://github.com/user-attachments/assets/bc9bc2bc-1d1b-4368-80f6-1d38c4044e5b)
 
-
-
 ---
 
 ### Trees
@@ -314,9 +314,9 @@ Creates a forest in a cylindrical shape from your clicked block.
 
 ![forest2](https://github.com/user-attachments/assets/7403d9dc-cb75-45d2-8d04-f8d4f13e6649)
 
+---
 
-
-### utility brushes:
+### Utility Brushes:
 * /b drain - removes liquids on the liquid layer
 
 ![drain2](https://github.com/user-attachments/assets/a951a7da-5ad5-4356-a5c2-b82a7c7f0f98)
@@ -328,12 +328,14 @@ Creates a forest in a cylindrical shape from your clicked block.
 
 * /b er - Entity Removal, a brush to remove entities such as drops, animals, mobs. Does not remove all entities. NOT UNDOABLE, so be careful.
 
+---
 
-### just for fun:
+### Just For Fun:
 
 
 * /b lightning - shoots a bolt of lightning at your target block
 
+---
 
 ### Client Settings:
 
@@ -345,6 +347,7 @@ Creates a forest in a cylindrical shape from your clicked block.
 
 * /vs highlight true|false - to set if you want your target block highlighted ("hl" for shorthand)
 
+---
 
 ## Permissions
 
