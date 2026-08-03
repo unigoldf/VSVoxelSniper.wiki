@@ -206,51 +206,49 @@ https://www.youtube.com/watch?v=bTlaWFfl3R0
 
 ### Clone Stamp
 
-* /b cs _Mode_ r:_rRotationMode_ q:_QueueMode_ f:_(boolean)ForestMode_ d:_ForestModeDensity_
+/b cs Mode r:RotationMode q:QueueMode f:(boolean)ForestMode d:ForestModeDensity
 
-> Clone stamp is a tool to quickly copy and paste decorations around an environment. A great use case is custom trees and boulders.
+Clone Stamp is a tool to quickly copy and paste decorations around an environment — great for custom trees and boulders.
 
-> Specify the radius of the copied area with your brush size, and the height with /vh #.
+- **Copy radius** is determined by your brush size; **height** by `/vh #`.
+- **Copy** an area by clicking the base with **Blasting Powder**.
+  - 💡 *Tip: build your decoration on top of a dirt block, then copy from that block.*
+- Adjust the vertical copy position with `/vc #`.
 
-> Copy an area by clicking the base with the gunpower. 
+**Mode** — Example: `/b cs a`
 
-> * tip: build your thing on top of a dirt block, then copy from that block.
+| Tool Mode | Behavior |
+|-----------|----------|
+| `a` | Pastes without air |
+| `f` | Pastes without altering any non-air blocks in the paste zone |
+| `d` | Pastes including air from the copied region |
 
-> You can alter the vertical copy position with the /vc # command. 
+**Rotation** — Example: `/b cs r:c`
 
-**Clone Stamp Mode** - Example: /b cs a
+| Rotation Mode | Behavior |
+|---------------|----------|
+| `n` | No rotation |
+| `r` | Random rotation |
+| `c` | Cycled rotation (rotates 90° per placement) |
 
-> * _a_ - pastes without air
+**Queue** — Example: `/b cs q:r`
 
-> * _f_ - pastes with out altering any non air blocks in the paste zone
+You can create a queue of up to **10 selections** by right-clicking with Blasting Powder. Press **Left Shift + Right Click** to clear your queue.
 
-> * _d_ - pastes including air in copied region
+| Queue Mode | Behavior |
+|------------|----------|
+| `s` | Single — no queue |
+| `r` | Random — each placement is randomly selected from your queue |
+| `c` | Cycle — each placement is selected sequentially from your queue |
 
-**Rotation** - Example: /b cs r:c
+**Forest Mode** — Example: `/b cs f:true`
 
-> * _n_ - no rotation
+Uses the same algorithm as the Forest brush to spread placement over an area rather than at a single block.
 
-> * _r_ - random rotation
+**Forest Density** — Example: `/b cs d:.8`
 
-> * _c_ - cycled rotation, every placement rotates by 90 degrees
+Specifies the density of placement when Forest Mode is enabled. Range: `.01` – `1`.
 
-**Queue** - Example: /b cs q:r
-
-> You can create a queue of up to 10 selections by right clicking with your gunpowder. Left Shift + Right Click to clear your queue.
-
-> * _s_ - single, no queue
-
-> * _r_ - random, each placement is randomly selected from your queue
-
-> * _c_ - cycle, each placement is selected sequentially from your queue
-
-**Forest Mode** - Example: /b cs f:true
-
-> Will use the same algorithm as the forest brush to execute your placement over an area, rather than just the single block your click.
-
-**Forest Density** - Example: /b cs d:.8
-
-> Specify the density of placement if forest mode is enabled. Between .01 and 1.
 
 
 ### Height Brush
