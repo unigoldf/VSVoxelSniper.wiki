@@ -20,25 +20,12 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 
 ## Brush Size
 
-**Basic brush size:**
-
-/b #
-> Example: `/b 6`
-
-**Alternate (modified) brush size** — activated by holding **Left Shift**:
-
-/b #,#
-> Example: `/b 15,5` *(normal size: 15, modified size: 5)*
-
-**Random brush size range:**
-
-/b #-#
-> Example: `/b 1-10` *(each click picks a random size between 1 and 10)*
-
-**Range with modified size:**
-
-/b #-#,#-#
-> Example: `/b 10-20,3-7` *(normal range: 10–20, modified range: 3–7)*
+| Description | Structure | Description | Example |
+|-------------|-----------|-------------|---------|
+| Fixed Size | /b # | Each stroke will use the same size. | /b 7 | 
+| Modifiable Size | /b #,# | The second number will be used as the brush size while left shift is held | /b 10,5 |
+| Ranged Size | /b #-# | Each stroke size will be randomly selected between the supplied numbers | /b 5-20 |
+| Ranged and Modified | /b #-#,#-# | Uses two ranges, the second being activated while left shift is held | /b 10-20,3-10 |
 
 ---
 ## Brush Material Performers
