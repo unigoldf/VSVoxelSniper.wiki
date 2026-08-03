@@ -5,79 +5,75 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 <img width="157" height="87" alt="image" src="https://github.com/user-attachments/assets/484d6bcd-294d-4d8c-9945-7469ea54eaed" />
 
 
-## **Undo:**
-* /u - to undo once
 
-* /u 5 -  to undo 5 times
+---
 
+## Undo
 
-## **Set Your Brush Size:**
+| Command | Description |
+|---------|-------------|
+| `/u` | Undo once |
+| `/u 5` | Undo 5 times |
 
-
-set brush size
-
-* /b #   
-
-example: /b 6
+---
 
 
+## Brush Size
 
-Set an alternate (modified) brush size which is activated by holding the left shift key.
+**Basic brush size:**
 
-* /b #,#   
+/b #
+> Example: `/b 6`
 
-example: /b 15,5   (in this example your normal brush size will be 15, if you hold left shift it will be modified to 5)
+**Alternate (modified) brush size** — activated by holding **Left Shift**:
 
+/b #,#
+> Example: `/b 15,5` *(normal size: 15, modified size: 5)*
 
+**Random brush size range:**
 
-Specify a range. Your brush size will be a random number between the two specified.
+/b #-#
+> Example: `/b 1-10` *(each click picks a random size between 1 and 10)*
 
-* /b #-#   
+**Range with modified size:**
 
-example: /b 1-10   (in this example every time your click the brush size will be a random size between 1 and 10)
+/b #-#,#-#
+> Example: `/b 10-20,3-7` *(normal range: 10–20, modified range: 3–7)*
 
+---
+## Brush Material Performers
 
+Performers define how materials interact with existing blocks when brushing.
 
-Use a range and modified size.
+| Code | Name | Description |
+|------|------|-------------|
+| `m` | **Material** | Places material(s) in the shape specified |
+| `mm` | **Material Replace** | Replaces specified material(s) with another specified material(s) |
+| `o` | **Override** | Replaces all non-air blocks with specified material(s) |
+| `os` | **Override Solid** | Replaces all non-air blocks on the **Solid** layer with specified material(s) |
+| `ol` | **Override Liquid** | Replaces all non-air blocks on the **Fluid** layer with specified material(s) |
 
-* /b #-#,#-#   
-example: /b 10-20,3-7   (Normal range is 10 to 20, and the modified range is 3 to 7)
+**Examples:**
+- `/b b mm` — Ball brush that only replaces specified material types
+- `/b v m` — Voxel brush that replaces everything
 
-
-
-## **Brush Material Performers**
-
-* m - Material, places material(s) in the shape specified.
-
-* mm - Material Replace, replaces a specified material(s) with another specified material(s).
-
-* o - Override, Replace all non air blocks with specified material(s).
-
-* os - Override Solid, Replace all blocks that contain a non air blocktype on the Solid layer with specified material(s).
-
-* ol - Override Liquid, Replace all blocks that contain a non air blocktype on the Fluid layer with specified material(s).
-
-* example: /b b mm   (ball brush that will only replace specified material types)
-
-* example: /b v m   (voxel brush that will replace everything)
+---
 
 
 
-## **Material Selection**
+## Material Selection
 
-Place Material:
+| Command | Description |
+|---------|-------------|
+| `/v` | Sets your material list to whichever block you're looking at |
+| `/v BlockID` | Sets your material list to the specified block ID |
+| `/v add BlockID` | Adds the specified material to your material list *(can also just look at the desired block)* |
+| `/v remove BlockID` | Removes the specified material from your material list *(can also just look at the desired block)* |
+| `/vr ...` | Handles the material **replace** list — same syntax as `/v` |
 
-* /v - sets your material list to whichever block you're looking at.
+> 📖 Block IDs: [Vintage Story Wiki — Block Codes](https://wiki.vintagestory.at/Block_codes)
 
-* /v BlockID - sets your material list to the specified block id.
-
-https://wiki.vintagestory.at/Block_codes
-
-* /v add BlockID - adds the specified material to your material list. (you can also just look at the desired block)
-
-* /v remove BlockID - removes the specified material from your material list. (you can also just look at the desired block)
-
-* /vr handles the material replace list, and has the same handling features.
+---
 
 
 
