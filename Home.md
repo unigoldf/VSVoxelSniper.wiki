@@ -21,21 +21,21 @@ You're currently able to undo your last 30 brush strokes.
 
 | Usage | Structure | Description | Example |
 |:------|:----------|:------------|:--------|
-| Fixed Size | /b # | Each stroke will have the same radius. | /b 7 | 
-| Modifiable Size | /b #,# | The second number will be used as the brush radius while left shift is held | /b 10,5 |
-| Ranged Size | /b #-# | Each stroke radius will be randomly selected between the supplied numbers | /b 5-20 |
-| Ranged and Modified | /b #-#,#-# | Uses two ranges, the second being activated while left shift is held | /b 10-20,3-10 |
+| Fixed Size | `/b #` | Each stroke will have the same radius. | `/b 7` | 
+| Modifiable Size | `/b #,#` | The second number will be used as the brush radius while left shift is held | `/b 10,5` |
+| Ranged Size | `/b #-#` | Each stroke radius will be randomly selected between the supplied numbers | `/b 5-20` |
+| Ranged and Modified | `/b #-#,#-#` | Uses two ranges, the second being activated while left shift is held | `/b 10-20,3-10` |
 
 ---
-
 
 ## Voxel Height
 
 Certain brushes such as the Spike Brush and Cylinder brush have a vertical component.
 | Usage | Structure | Description | Example |
 |:------|:----------|:------------|:--------|
-| Fixed Size | /vh # | Each stroke will have the same height | /vh 12 | 
-| Ranged Height | /vh #-# | Each stroke will be randomly selected between the supplied numbers | /v 6-12 |
+| Fixed Size | `/vh #` | Each stroke will have the same height | `/vh 12` | 
+| Ranged Height | `/vh #-#` | Each stroke will be randomly selected between the supplied numbers | `/v 6-12` |
+
 
 ---
 
@@ -44,7 +44,7 @@ Certain brushes such as the Spike Brush and Cylinder brush have a vertical compo
 The only current use case for this is a vertical offset when performing a copy operation in the clone stamp brush. I've never found this method of implementation useful, so it may be subject to change. For now however, it works the same way as the original plugin.
 | Usage | Structure | Description | Example |
 |:------|:----------|:------------|:--------|
-| Fixed Size | /vc # | Each stroke will have the same vertical offset | /vh 12 | 
+| Fixed Size | `/vc #` | Each stroke will have the same vertical | `/vh 12` | 
 
 ---
 
@@ -66,8 +66,6 @@ Performers define how materials interact with existing blocks when brushing.
 
 ---
 
-
-
 ## Material Selection
 
 | Command | Description |
@@ -76,7 +74,7 @@ Performers define how materials interact with existing blocks when brushing.
 | `/v BlockID` | Sets your material list to the specified block ID |
 | `/v add BlockID` | Adds the specified material to your material list *(can also just look at the desired block)* |
 | `/v remove BlockID` | Removes the specified material from your material list *(can also just look at the desired block)* |
-| `/vr ...` | Handles the material **replace** list — same syntax as `/v` |
+| `/vr ...` | Handles the material replace list. Same handling functions as `/v` |
 
 > 📖 Block IDs: [Vintage Story Wiki — Block Codes](https://wiki.vintagestory.at/Block_codes)
 
