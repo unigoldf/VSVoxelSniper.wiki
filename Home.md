@@ -163,7 +163,9 @@ These brushes work by either adding or removing blocks around existing blocks ba
 
 ![fill2](https://github.com/user-attachments/assets/3e7c5033-f920-4a3b-a72c-aed6e435c437)
 
+* /b e smooth
 
+![smooth2](https://github.com/user-attachments/assets/ee39c8f1-944c-48af-9be5-b78c3bef4806)
 
 ### Blend Brushes:
 | Command | Brush |
