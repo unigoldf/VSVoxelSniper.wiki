@@ -10,7 +10,7 @@ The tools you need are the Ornate Gold Arrow, and Blasting Powder.
 
 You're currently able to undo your last 30 brush strokes.
 
-| Command | Description |
+| Usage | Description |
 |---------|-------------|
 | `/u` | To undo once |
 | `/u 5` | To undo 5 times |
@@ -19,11 +19,11 @@ You're currently able to undo your last 30 brush strokes.
 
 ## Brush Size
 
-| Description | Structure | Description | Example |
-|-------------|-----------|-------------|---------|
-| Fixed Size | /b # | Each stroke will use the same size. | /b 7 | 
-| Modifiable Size | /b #,# | The second number will be used as the brush size while left shift is held | /b 10,5 |
-| Ranged Size | /b #-# | Each stroke size will be randomly selected between the supplied numbers | /b 5-20 |
+| Usage | Structure | Description | Example |
+|:------|:----------|:------------|:--------|
+| Fixed Size | /b # | Each stroke will have the same radius. | /b 7 | 
+| Modifiable Size | /b #,# | The second number will be used as the brush radius while left shift is held | /b 10,5 |
+| Ranged Size | /b #-# | Each stroke radius will be randomly selected between the supplied numbers | /b 5-20 |
 | Ranged and Modified | /b #-#,#-# | Uses two ranges, the second being activated while left shift is held | /b 10-20,3-10 |
 
 ---
@@ -31,13 +31,13 @@ You're currently able to undo your last 30 brush strokes.
 
 Performers define how materials interact with existing blocks when brushing.
 
-| Code | Name | Description |
+| Performer | Name | Description |
 |------|------|-------------|
 | `m` | **Material** | Places material(s) in the shape specified |
 | `mm` | **Material Replace** | Replaces specified material(s) with another specified material(s) |
 | `o` | **Override** | Replaces all non-air blocks with specified material(s) |
-| `os` | **Override Solid** | Replaces all non-air blocks on the **Solid** layer with specified material(s) |
-| `ol` | **Override Liquid** | Replaces all non-air blocks on the **Fluid** layer with specified material(s) |
+| `os` | **Override Solid** | Replaces all non-air blocks on the solid layer with specified material(s) |
+| `ol` | **Override Liquid** | Replaces all non-air blocks on the fluid layer with specified material(s) |
 
 **Examples:**
 - `/b b mm` — Ball brush that only replaces specified material types
