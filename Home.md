@@ -27,6 +27,27 @@ You're currently able to undo your last 30 brush strokes.
 | Ranged and Modified | /b #-#,#-# | Uses two ranges, the second being activated while left shift is held | /b 10-20,3-10 |
 
 ---
+
+
+## Voxel Height
+
+Certain brushes such as the Spike Brush and Cylinder brush have a vertical component.
+| Usage | Structure | Description | Example |
+|:------|:----------|:------------|:--------|
+| Fixed Size | /vh # | Each stroke will have the same height | /vh 12 | 
+| Ranged Height | /vh #-# | Each stroke will be randomly selected between the supplied numbers | /v 6-12 |
+
+---
+
+## Voxel Centroid
+
+The only current use case for this is a vertical offset when performing a copy operation in the clone stamp brush. I've never found this method of implementation useful, so it may be subject to change. For now however, it works the same way as the original plugin.
+| Usage | Structure | Description | Example |
+|:------|:----------|:------------|:--------|
+| Fixed Size | /vc # | Each stroke will have the same vertical offset | /vh 12 | 
+
+---
+
 ## Brush Material Performers
 
 Performers define how materials interact with existing blocks when brushing.
