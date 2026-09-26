@@ -88,11 +88,11 @@ Performers define how materials interact with existing blocks when brushing.
 <img width="529" height="366" alt="image" src="https://github.com/user-attachments/assets/6d64a6d6-1054-4121-9d4c-ac1391163ecc" />
 
 
-* **Line** - /b line - set starting point with gunpowder, set target point with the arrow) (hold left shift to use your players position
+* **Line** - /b line - Created a line between two points. Set starting point with gunpowder, set end point with the arrow (hold left shift to use your players position.
 
-* **Ray** - /b ray - creates a line from your head position to the target block
+* **Ray** - /b ray - Creates a line from your head position to the target block.
 
-* **Set** - /b set - sets a defined volume to the specified material) (hold left shift to use your players position
+* **Set** - /b set - Sets a defined volume to the specified material. Set starting point with gunpowder, set end point with the arrow (hold left shift to use your players position
 
 * **Spike** - /b spike - INTENSIVE! Creates a spike. Use /vh # or /vh #-# to specify the length or use a range of lengths. Your brush size will determine the base size. The brush size is hard limited to a maximum of 25 for this brush.
 
