@@ -149,21 +149,19 @@ Performers define how materials interact with existing blocks when brushing.
 
 ### Erosion Brushes:
 
-* /b e melt - to melt the terrain
+These brushes work by either adding or removing blocks around existing blocks based on the number of faces that are exposed on said existing blocks. Each variant of this brush simply uses different numerical thresholds when deciding to fill in or remove a block.
+
+* /b e melt
 
 ![melt2](https://github.com/user-attachments/assets/aacfea14-42f7-4369-963f-ec927ad58594)
 
-* /b e lift - to lift the terrain
+* /b e lift
 
 ![lift2](https://github.com/user-attachments/assets/ab235488-8bcf-4066-b1ad-cb848ffc2af9)
 
-* /b e fill - to fill the terrain
+* /b e fill
 
 ![fill2](https://github.com/user-attachments/assets/3e7c5033-f920-4a3b-a72c-aed6e435c437)
-
-* /b e smooth - to smooth the terrain
-
-![smooth2](https://github.com/user-attachments/assets/ee39c8f1-944c-48af-9be5-b78c3bef4806)
 
 
 
